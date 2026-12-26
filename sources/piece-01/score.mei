@@ -23,6 +23,9 @@
             <application version="1" xml:id="lets-encode">
                <name xml:id="name-1">Let's Encode!</name>
             </application>
+            <application xml:id="app-uploaded-encoding">
+               <name>Uploaded encoding</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -73,6 +76,14 @@
                <p>Set the repeats and endings (P0004)</p>
             </changeDesc>
          </change>
+         <change n="6" isodate="2026-12-26">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0005)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -112,194 +123,876 @@
       <body xml:id="body-1">
          <mdiv xml:id="mdiv-1" n="1">
             <score xml:id="score-1">
-               <scoreDef xml:id="scoreDef-1">
+               <scoreDef xml:id="scoreDef-1" keysig="1s">
                   <staffGrp xml:id="scoreDef-1-staffGrp-1">
-                     <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
+                     <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="4">
+                        <label xml:id="scoreDef-1-label-1">Violine</label>
+                     </staffDef>
+                     <staffGrp xml:id="scoreDef-1-staffGrp-2" symbol="brace" bar.thru="true">
+                        <label xml:id="scoreDef-1-label-2">Klavier</label>
+                        <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="4"/>
+                        <staffDef xml:id="scoreDef-1-staffDef-3" n="3" lines="5" clef.shape="F" clef.line="4" meter.count="3" meter.unit="4"/>
+                     </staffGrp>
                   </staffGrp>
                </scoreDef>
                <section xml:id="section-1">
                   <pb xml:id="pb-1" n="1" facs="#surface-1"/>
                   <measure xml:id="measure-1" n="0" metcon="false" facs="#zone-1-1">
-                     <staff xml:id="measure-1-staff-1" n="1">
-                        <layer xml:id="measure-1-layer-1" n="1">
-                           <mRest xml:id="measure-1-mRest-1"/>
+                     <mNum xml:id="ax3b26j" />
+                     <staff xml:id="bjajwyn" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="c12onwr8" n="1">
+                           <note xml:id="d1u8cwp0" dur.ppq="12" dur="4" oct="5" pname="e">
+                              <verse xml:id="edbmc3y" n="1">
+                                 <syl xml:id="f1yngcu6" con="s" wordpos="s">Im</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <staff xml:id="v1yhuf9c" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="x4e4ycj" n="1">
+                           <rest xml:id="ybeffnq" dur.ppq="12" dur="4" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="w1k3swz4" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="zn19edc" n="5">
+                           <rest xml:id="a7lwe06" dur.ppq="12" dur="4" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-2" n="1" facs="#zone-1-2">
-                     <staff xml:id="measure-2-staff-1" n="1">
-                        <layer xml:id="measure-2-layer-1" n="1">
-                           <mRest xml:id="measure-2-mRest-1"/>
+                     <staff xml:id="qd53hje" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="w6hniym" n="1">
+                           <note xml:id="xca7pkn" dur.ppq="24" dur="2" oct="4" pname="f" accid.ges="s">
+                              <verse xml:id="z1jjg4yd" n="1">
+                                 <syl xml:id="aaissgk" con="s" wordpos="s">der</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="cibi1e1" dur.ppq="12" dur="4" oct="4" pname="a" artic="stacc"/>
                         </layer>
                      </staff>
+                     <staff xml:id="k1435kt1" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="mapbdyc" n="1">
+                           <rest xml:id="n1gmnxlr" dur.ppq="12" dur="4" />
+                           <chord xml:id="p1bj4eyl" dur.ppq="12" dur="4">
+                              <note xml:id="oe56svb" oct="4" pname="g" />
+                              <note xml:id="q1w2h82f" oct="4" pname="b" />
+                              <note xml:id="r15b73e7" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="tztkok7" dur.ppq="12" dur="4">
+                              <note xml:id="s5silzy" oct="4" pname="g" />
+                              <note xml:id="u1n8yhhv" oct="4" pname="b" />
+                              <note xml:id="v1uj6uu0" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="l143hq17" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="wm1v6f0" n="5">
+                           <note xml:id="xyrqm2c" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                        </layer>
+                     </staff>
+                     <tempo xml:id="rxxx0v5" place="above" staff="1" tstamp="1" xml:lang="it" midi.bpm="80">
+                        <rend xml:id="s1sszrnm" fontweight="bold">Andante</rend>
+                     </tempo>
+                     <dynam xml:id="u65bwr4" place="below" staff="1" tstamp="1" vgrp="2000">p</dynam>
                   </measure>
                   <measure xml:id="measure-3" n="2" facs="#zone-1-3">
-                     <staff xml:id="measure-3-staff-1" n="1">
-                        <layer xml:id="measure-3-layer-1" n="1">
-                           <mRest xml:id="measure-3-mRest-1"/>
+                     <staff xml:id="n1s96pfk" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="of1ssly" n="1">
+                           <note xml:id="p10digu5" dur.ppq="12" dur="4" oct="5" pname="e">
+                              <verse xml:id="qfljmhh" n="1">
+                                 <syl xml:id="runvyqx" con="s" wordpos="s">schö</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="ur452xu" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           <note xml:id="v1sw3h9u" dur.ppq="12" dur="4" oct="5" pname="c" />
                         </layer>
                      </staff>
+                     <staff xml:id="h1rikpro" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="jvg66q3" n="1">
+                           <rest xml:id="kcqcs5b" dur.ppq="12" dur="4" />
+                           <chord xml:id="mmmmxj1" dur.ppq="12" dur="4">
+                              <note xml:id="l1p6g68a" oct="4" pname="d" />
+                              <note xml:id="nh2unhr" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="p147u2q6" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="r1qg3gn0" dur.ppq="12" dur="4">
+                              <note xml:id="q1degg7c" oct="4" pname="d" />
+                              <note xml:id="skhx5lf" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="u14xpado" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="i1o23kpc" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="v1vdjtxn" n="5">
+                           <note xml:id="w4d2iwa" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="t1jlqah6" startid="#p10digu5" endid="#ur452xu" />
                   </measure>
                   <measure xml:id="measure-4" n="3" facs="#zone-1-4">
-                     <staff xml:id="measure-4-staff-1" n="1">
-                        <layer xml:id="measure-4-layer-1" n="1">
-                           <mRest xml:id="measure-4-mRest-1"/>
+                     <staff xml:id="f13zqor4" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="g1s5wqt0" n="1">
+                           <note xml:id="h19qgj2g" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s">
+                              <verse xml:id="j7zwcc8" n="1">
+                                 <syl xml:id="k1js521z" con="s" wordpos="s">nen</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="nqc9eht" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           <note xml:id="p1x9ohm" dur.ppq="12" dur="4" oct="5" pname="c" />
                         </layer>
                      </staff>
+                     <staff xml:id="g1s1d699" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="ialaoq9" n="1">
+                           <rest xml:id="jduzaor" dur.ppq="12" dur="4" />
+                           <chord xml:id="lihbj5y" dur.ppq="12" dur="4">
+                              <note xml:id="k138rv3w" oct="4" pname="g" />
+                              <note xml:id="m1hk2uv7" oct="4" pname="b" />
+                              <note xml:id="n2avdz0" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="ppqigfa" dur.ppq="12" dur="4">
+                              <note xml:id="oniml16" oct="4" pname="g" />
+                              <note xml:id="qb2up9i" oct="4" pname="b" />
+                              <note xml:id="r16o09ja" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="h1b6sy88" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="seusg2d" n="5">
+                           <note xml:id="t1h29h8j" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="m12kqz4o" startid="#h19qgj2g" endid="#nqc9eht" />
                   </measure>
                   <measure xml:id="measure-5" n="4" facs="#zone-1-5">
-                     <staff xml:id="measure-5-staff-1" n="1">
-                        <layer xml:id="measure-5-layer-1" n="1">
-                           <mRest xml:id="measure-5-mRest-1"/>
+                     <staff xml:id="zncs3mc" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="a1bi0n0u" n="1">
+                           <tuplet xml:id="b1as1dxl" num="3" numbase="2">
+                              <note xml:id="cfelz14" dur.ppq="4" dur="8" oct="5" pname="c">
+                                 <verse xml:id="d1a99fbv" n="1">
+                                    <syl xml:id="ezczhb" con="s" wordpos="s">Mo</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="g1rwtalj" dur.ppq="4" dur="8" oct="4" pname="b" />
+                              <note xml:id="h7ptcz9" dur.ppq="4" dur="8" oct="4" pname="g" />
+                           </tuplet>
+                           <note xml:id="inqxss5" dur.ppq="12" dur="4" oct="5" pname="c" />
+                           <note xml:id="ji0hynq" dur.ppq="12" dur="4" oct="5" pname="d" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="duywpuc" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="f1dqxl5a" n="1">
+                           <chord xml:id="h2zrwgg" dur.ppq="12" dur="4">
+                              <note xml:id="gvw0tak" oct="4" pname="d" />
+                              <note xml:id="i1szd7vy" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="k1alobce" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="mjyli2d" dur.ppq="12" dur="4">
+                              <note xml:id="l1py5c7q" oct="4" pname="d" />
+                              <note xml:id="n1aqf8z" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="p3vlr7m" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="r15ucc9w" dur.ppq="12" dur="4">
+                              <note xml:id="qogzrnq" oct="4" pname="d" />
+                              <note xml:id="sk7u7o4" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="ugtzchy" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="e6fourb" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="vgz5nfo" n="5">
+                           <note xml:id="w1qvy4g2" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
                         </layer>
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-6" n="1"/>
                   <measure xml:id="measure-6" n="5" left="rptstart" facs="#zone-1-6">
-                     <staff xml:id="measure-6-staff-1" n="1">
-                        <layer xml:id="measure-6-layer-1" n="1">
-                           <mRest xml:id="measure-6-mRest-1"/>
+                     <staff xml:id="tp5vpi0" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="u1eb2220" n="1">
+                           <note xml:id="vrhgpvz" dur.ppq="12" dur="4" oct="4" pname="g">
+                              <verse xml:id="w18a9y5h" n="1">
+                                 <syl xml:id="x1fqkwtg" con="s" wordpos="s">nat</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="anqfvdg" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           <note xml:id="bhjzeoo" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
                         </layer>
                      </staff>
+                     <staff xml:id="g1ur86s5" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="i1ppy8mx" n="1">
+                           <chord xml:id="kas9044" dur.ppq="12" dur="4">
+                              <note xml:id="j1ojlv55" oct="4" pname="g" />
+                              <note xml:id="l53nlmj" oct="4" pname="b" />
+                              <note xml:id="mz5h56" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="oqbebsc" dur.ppq="12" dur="4">
+                              <note xml:id="nnne4hm" oct="4" pname="g" />
+                              <note xml:id="p15f03pp" oct="4" pname="b" />
+                              <note xml:id="q17b562h" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="s189lh5f" dur.ppq="12" dur="4">
+                              <note xml:id="r12dwe2m" oct="4" pname="g" />
+                              <note xml:id="tg6ye9q" oct="4" pname="b" />
+                              <note xml:id="u1o7v9lp" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="h1a137g9" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="vrsbbnn" n="5">
+                           <note xml:id="w17y5zum" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="zv6vmuu" startid="#vrhgpvz" endid="#anqfvdg" />
                   </measure>
                   <measure xml:id="measure-7" n="6" facs="#zone-1-7">
-                     <staff xml:id="measure-7-staff-1" n="1">
-                        <layer xml:id="measure-7-layer-1" n="1">
-                           <mRest xml:id="measure-7-mRest-1"/>
+                     <staff xml:id="mfyhjxb" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="n1ugg9he" n="1">
+                           <note xml:id="o1ribclh" dur.ppq="12" dur="4" oct="4" pname="g">
+                              <verse xml:id="p1tnkkrl" n="1">
+                                 <syl xml:id="qfaqhqe" con="s" wordpos="s">Mai</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="tfels9d" dur.ppq="12" dur="4" oct="4" pname="b" />
+                           <note xml:id="u19vav5u" dur.ppq="12" dur="4" oct="5" pname="d" />
                         </layer>
                      </staff>
+                     <staff xml:id="g1dl7kzs" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="i1m5g4ej" n="1">
+                           <rest xml:id="j1i48wqb" dur.ppq="12" dur="4" />
+                           <chord xml:id="l1dsw324" dur.ppq="12" dur="4">
+                              <note xml:id="k1xu8iz6" oct="4" pname="c" />
+                              <note xml:id="mijs9zn" oct="5" pname="e" />
+                              <note xml:id="n1ebbmgu" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="p7da0kv" dur.ppq="12" dur="4">
+                              <note xml:id="o1dbb0lw" oct="4" pname="c" />
+                              <note xml:id="q6fgx1e" oct="5" pname="e" />
+                              <note xml:id="r1hppjnv" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="h16f9n8u" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="sxi5zka" n="5">
+                           <note xml:id="t16a7a1" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="scc4xy2" startid="#o1ribclh" endid="#tfels9d" />
                   </measure>
                   <measure xml:id="measure-8" n="7" facs="#zone-1-8">
-                     <staff xml:id="measure-8-staff-1" n="1">
-                        <layer xml:id="measure-8-layer-1" n="1">
-                           <mRest xml:id="measure-8-mRest-1"/>
+                     <staff xml:id="e1f966r5" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="h1xflcwd" n="1">
+                           <note xml:id="i1h22bcu" dur.ppq="12" dur="4" oct="4" pname="g">
+                              <verse xml:id="j1fajqb7" n="1">
+                                 <syl xml:id="k6makgq" con="s" wordpos="s">als</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="n1mnbbo7" dur.ppq="12" dur="4" oct="5" pname="e" />
+                           <note xml:id="ox5qqoz" dur.ppq="12" dur="4" oct="4" pname="g" />
                         </layer>
                      </staff>
+                     <staff xml:id="ddc4tcg" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="fm19ebd" n="1">
+                           <rest xml:id="g1ku45k3" dur.ppq="12" dur="4" />
+                           <chord xml:id="ieewfoe" dur.ppq="12" dur="4">
+                              <note xml:id="hgue7g" oct="4" pname="d" />
+                              <note xml:id="j15j940l" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="l17k83vg" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="n33fxac" dur.ppq="12" dur="4">
+                              <note xml:id="mk7vnhm" oct="4" pname="d" />
+                              <note xml:id="o1wa78ru" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="ql6ch5k" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="em76wtf" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="r1mr3m4t" n="5">
+                           <note xml:id="s1cx676t" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <dynam xml:id="f1wg36bz" place="below" staff="1" tstamp="1" vgrp="2000">f</dynam>
+                     <slur xml:id="mvl6qvj" startid="#i1h22bcu" endid="#n1mnbbo7" />
                   </measure>
                   <measure xml:id="measure-9" n="8" facs="#zone-1-9">
-                     <staff xml:id="measure-9-staff-1" n="1">
-                        <layer xml:id="measure-9-layer-1" n="1">
-                           <mRest xml:id="measure-9-mRest-1"/>
+                     <staff xml:id="y1lfg7bm" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="z1pqf772" n="1">
+                           <note xml:id="a1bdizwh" dur.ppq="24" dur="2" oct="5" pname="e">
+                              <verse xml:id="bhgzfc6" n="1">
+                                 <syl xml:id="ccj7j1f" con="s" wordpos="s">al</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="e115ymw5" dur.ppq="12" dur="4" oct="5" pname="c" artic="stacc"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="ck195ky" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="eez0ouf" n="1">
+                           <chord xml:id="guyvi8x" dur.ppq="12" dur="4">
+                              <note xml:id="fdyvx4i" oct="4" pname="d" />
+                              <note xml:id="h1n7pydp" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="j1md2ch6" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="l152m9cw" dur.ppq="12" dur="4">
+                              <note xml:id="k1by1z15" oct="4" pname="d" />
+                              <note xml:id="m1dkcotn" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="o31hxk5" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="qvre0zh" dur.ppq="12" dur="4">
+                              <note xml:id="pri0ulp" oct="4" pname="d" />
+                              <note xml:id="r124yt58" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="t13smvlo" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="dhiql8r" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="u14g421d" n="5">
+                           <note xml:id="v7o5s4l" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
                         </layer>
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-10" n="2"/>
                   <measure xml:id="measure-10" n="9" facs="#zone-1-10">
-                     <staff xml:id="measure-10-staff-1" n="1">
-                        <layer xml:id="measure-10-layer-1" n="1">
-                           <mRest xml:id="measure-10-mRest-1"/>
-                        </layer>
+                     <staff xml:id="staff-1" n="1">
+                        <layer xml:id="layer-1" n="1"/>
+                     </staff>
+                     <staff xml:id="staff-2" n="2">
+                        <layer xml:id="layer-2" n="1"/>
+                     </staff>
+                     <staff xml:id="staff-3" n="3">
+                        <layer xml:id="layer-3" n="1"/>
                      </staff>
                   </measure>
                   <measure xml:id="measure-11" n="10" facs="#zone-1-11">
-                     <staff xml:id="measure-11-staff-1" n="1">
-                        <layer xml:id="measure-11-layer-1" n="1">
-                           <mRest xml:id="measure-11-mRest-1"/>
+                     <staff xml:id="p355vu" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="ql5xqqy" n="1">
+                           <note xml:id="r1unc13c" dots="1" dur.ppq="18" dur="4" oct="4" pname="f" accid.ges="s">
+                              <verse xml:id="tk2w343" n="1">
+                                 <syl xml:id="uxy0ao" con="s" wordpos="s">Knos</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="w13njd5v" dur.ppq="6" dur="8" oct="4" pname="g" />
+                           <note xml:id="x1qj1lww" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="f1v5jw6l" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="hdrs5v3" n="1">
+                           <rest xml:id="i1o7t7d8" dur.ppq="12" dur="4" />
+                           <chord xml:id="k1kwqd3j" dur.ppq="12" dur="4">
+                              <note xml:id="jur6qid" oct="4" pname="c" />
+                              <note xml:id="lfxd420" oct="5" pname="e" />
+                              <note xml:id="msrbe3y" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="o1lve3sc" dur.ppq="12" dur="4">
+                              <note xml:id="n1gfe9i0" oct="4" pname="c" />
+                              <note xml:id="pecaqz2" oct="5" pname="e" />
+                              <note xml:id="qw0qem6" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="g1crpo7x" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="rev8332" n="5">
+                           <note xml:id="sasz9vx" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" />
                         </layer>
                      </staff>
                   </measure>
                   <ending xml:id="section-1-ending-1" n="1" label="1.">
                      <measure xml:id="measure-12" n="11" right="rptend" facs="#zone-1-12">
-                        <staff xml:id="measure-12-staff-1" n="1">
-                           <layer xml:id="measure-12-layer-1" n="1">
-                              <mRest xml:id="measure-12-mRest-1"/>
+                        <staff xml:id="i1lanys3" n="1" resp="#app-uploaded-encoding">
+                           <layer xml:id="jomj4cv" n="1">
+                              <note xml:id="kl1cw6h" dur.ppq="24" dur="2" oct="4" pname="a">
+                                 <verse xml:id="l1xfmc2i" n="1">
+                                    <syl xml:id="mc2b1w1" con="s" wordpos="s">pen</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="okloiia" dur.ppq="12" dur="4" oct="4" pname="b" artic="stacc"/>
+                           </layer>
+                        </staff>
+                        <staff xml:id="cm42v00" n="2" resp="#app-uploaded-encoding">
+                           <layer xml:id="e1sxiuyh" n="1">
+                              <rest xml:id="f1y9lhyq" dur.ppq="12" dur="4" />
+                              <chord xml:id="hpabwjz" dur.ppq="12" dur="4">
+                                 <note xml:id="g1hgdfz0" oct="4" pname="g" />
+                                 <note xml:id="ia95veo" oct="4" pname="b" />
+                                 <note xml:id="j10rrn1r" oct="5" pname="d" />
+                              </chord>
+                              <chord xml:id="l16ffhkh" dur.ppq="12" dur="4">
+                                 <note xml:id="k1g0yke0" oct="4" pname="g" />
+                                 <note xml:id="m1qv9t3l" oct="4" pname="b" />
+                                 <note xml:id="n9zxtdd" oct="5" pname="d" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="d1mwe67h" n="3" resp="#app-uploaded-encoding">
+                           <layer xml:id="ooi9itp" n="5">
+                              <note xml:id="pei8kla" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
                            </layer>
                         </staff>
                      </measure>
                   </ending>
                   <ending xml:id="section-1-ending-2" n="2" label="2.">
                      <measure xml:id="measure-13" n="12" facs="#zone-1-13" right="dbl">
-                        <staff xml:id="measure-13-staff-1" n="1">
-                           <layer xml:id="measure-13-layer-1" n="1">
-                              <mRest xml:id="measure-13-mRest-1"/>
+                        <staff xml:id="zonfic6" n="1" resp="#app-uploaded-encoding">
+                           <layer xml:id="a1rtzkrr" n="1">
+                              <note xml:id="bsbxl2x" dots="1" dur.ppq="18" dur="4" oct="4" pname="g">
+                                 <verse xml:id="c1db3lg0" n="1">
+                                    <syl xml:id="d17ky96d" con="s" wordpos="s">wun</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="f17gk45w" dur.ppq="6" dur="8" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="hvqyt7n" dur.ppq="12" dur="4" oct="5" pname="e" />
+                           </layer>
+                        </staff>
+                        <staff xml:id="z1gicp80" n="2" resp="#app-uploaded-encoding">
+                           <layer xml:id="bc3h65p" n="1">
+                              <rest xml:id="c5xj6zm" dur.ppq="12" dur="4" />
+                              <chord xml:id="ey89rbx" dur.ppq="12" dur="4">
+                                 <note xml:id="dho0jfv" oct="4" pname="d" />
+                                 <note xml:id="fxqpz37" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="h1n97o6f" oct="4" pname="a" />
+                              </chord>
+                              <chord xml:id="jg7n6m0" dur.ppq="12" dur="4">
+                                 <note xml:id="iekzy81" oct="4" pname="d" />
+                                 <note xml:id="k111qtrz" oct="4" pname="f" accid.ges="s" />
+                                 <note xml:id="m1lokl17" oct="4" pname="a" />
+                              </chord>
+                           </layer>
+                        </staff>
+                        <staff xml:id="a1rpz4tv" n="3" resp="#app-uploaded-encoding">
+                           <layer xml:id="n1q61jpb" n="5">
+                              <note xml:id="o17p82e1" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
                            </layer>
                         </staff>
                      </measure>
                   </ending>
                   <pb xml:id="pb-2" n="2" facs="#surface-2"/>
+                  <scoreDef xml:id="scoredef-change-1" keysig="2s"/>
                   <measure xml:id="measure-14" n="13" facs="#zone-2-1">
-                     <staff xml:id="measure-14-staff-1" n="1">
-                        <layer xml:id="measure-14-layer-1" n="1">
-                           <mRest xml:id="measure-14-mRest-1"/>
+                     <staff xml:id="r2vu8bh" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="u1ex3dzh" n="1">
+                           <note xml:id="v1rpllct" dur.ppq="12" dur="4" oct="5" pname="c" accid.ges="s">
+                              <verse xml:id="x1cqs38c" n="1">
+                                 <syl xml:id="y1gzqk43" con="s" wordpos="s">der</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="b11i87we" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           <note xml:id="c1dgr88m" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
                         </layer>
                      </staff>
+                     <staff xml:id="yat6y1i" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="amdkrs1" n="1">
+                           <chord xml:id="c1elu4lu" dur.ppq="12" dur="4">
+                              <note xml:id="b1vv0gg5" oct="4" pname="g" />
+                              <note xml:id="d122x01o" oct="4" pname="b" />
+                              <note xml:id="e1iuyhto" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="g1hipufo" dur.ppq="12" dur="4">
+                              <note xml:id="fbmcbo2" oct="4" pname="g" />
+                              <note xml:id="hnddfu2" oct="4" pname="b" />
+                              <note xml:id="i1xuj92q" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="k1mx3bs6" dur.ppq="12" dur="4">
+                              <note xml:id="j1i4yk4u" oct="4" pname="g" />
+                              <note xml:id="l3riv65" oct="4" pname="b" />
+                              <note xml:id="m1vegyb9" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z98ncmd" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="nbw4n1d" n="5">
+                           <note xml:id="o11n0va5" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="a4dy5iy" startid="#v1rpllct" endid="#b11i87we" />
                   </measure>
                   <measure xml:id="measure-15" n="14" facs="#zone-2-2">
-                     <staff xml:id="measure-15-staff-1" n="1">
-                        <layer xml:id="measure-15-layer-1" n="1">
-                           <mRest xml:id="measure-15-mRest-1"/>
+                     <staff xml:id="n1eitgbp" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="qmcvqfc" n="1">
+                           <note xml:id="r1oyfpp1" dur.ppq="24" dur="2" oct="4" pname="f" accid.ges="s">
+                              <verse xml:id="t6qgxec" n="1">
+                                 <syl xml:id="ulbbshh" con="s" wordpos="s">schö</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="wek36vo" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" artic="stacc"/>
                         </layer>
                      </staff>
+                     <staff xml:id="yaxmv8" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="a1xf4uab" n="1">
+                           <chord xml:id="c14vc18o" dur.ppq="12" dur="4">
+                              <note xml:id="bh57yb8" oct="4" pname="g" />
+                              <note xml:id="d1n5o59i" oct="4" pname="b" />
+                              <note xml:id="e1qnro60" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="gpj9vlg" dur.ppq="12" dur="4">
+                              <note xml:id="f1uswyc7" oct="4" pname="g" />
+                              <note xml:id="h1it5saz" oct="4" pname="b" />
+                              <note xml:id="iaaut04" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="k66g23a" dur.ppq="12" dur="4">
+                              <note xml:id="j6tuocr" oct="4" pname="g" />
+                              <note xml:id="lsqbqf4" oct="4" pname="b" />
+                              <note xml:id="m1yhwdww" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z1bm2amw" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="n1g2go5x" n="5">
+                           <note xml:id="o1ksa4lu" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
+                        </layer>
+                     </staff>
+                     <dynam xml:id="ofy2qzw" place="below" staff="1" tstamp="1" vgrp="2000">mf</dynam>
                   </measure>
                   <measure xml:id="measure-16" n="15" facs="#zone-2-3">
-                     <staff xml:id="measure-16-staff-1" n="1">
-                        <layer xml:id="measure-16-layer-1" n="1">
-                           <mRest xml:id="measure-16-mRest-1"/>
+                     <staff xml:id="i1uraw23" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="jox37jj" n="1">
+                           <note xml:id="khwzj8k" dur.ppq="12" dur="4" oct="4" pname="b">
+                              <verse xml:id="l1d92y4c" n="1">
+                                 <syl xml:id="mp2o6sv" con="s" wordpos="s">nen</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="p1ysduzz" dur.ppq="12" dur="4" oct="4" pname="g" />
+                           <note xml:id="qedhfrq" dur.ppq="12" dur="4" oct="4" pname="g" />
                         </layer>
                      </staff>
+                     <staff xml:id="yz31v8l" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="a6xrkyo" n="1">
+                           <rest xml:id="b1w52hmn" dur.ppq="12" dur="4" />
+                           <chord xml:id="eb27391" dur.ppq="12" dur="4">
+                              <note xml:id="chtam4u" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="f27yags" oct="5" pname="e" />
+                              <note xml:id="g7onxoo" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="jbvki6h" dur.ppq="12" dur="4">
+                              <note xml:id="h1osiuqz" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="k1busg69" oct="5" pname="e" />
+                              <note xml:id="lmc0s0u" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z1y19ips" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="mml15ey" n="5">
+                           <note xml:id="n1bnia28" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="o8jlkfa" startid="#khwzj8k" endid="#p1ysduzz" />
                   </measure>
                   <measure xml:id="measure-17" n="16" facs="#zone-2-4">
-                     <staff xml:id="measure-17-staff-1" n="1">
-                        <layer xml:id="measure-17-layer-1" n="1">
-                           <mRest xml:id="measure-17-mRest-1"/>
+                     <staff xml:id="a520cow" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="bs8ujik" n="1">
+                           <note xml:id="c1gdpvpr" dots="1" dur.ppq="18" dur="4" oct="4" pname="g">
+                              <verse xml:id="d1l674il" n="1">
+                                 <syl xml:id="e4yddy5" con="s" wordpos="s">Mo</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="g1efdx5r" dur.ppq="6" dur="8" oct="4" pname="f" accid.ges="s" />
+                           <note xml:id="i1q872he" dur.ppq="12" dur="4" oct="4" pname="g" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="y117ut2n" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="anamhcx" n="1">
+                           <rest xml:id="bufcnkk" dur.ppq="12" dur="4" />
+                           <chord xml:id="e5mxvkd" dur.ppq="12" dur="4">
+                              <note xml:id="c1x17m2u" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="f1mqk2pa" oct="5" pname="e" />
+                              <note xml:id="gdzw1eh" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="j1h76lzd" dur.ppq="12" dur="4">
+                              <note xml:id="hdir11q" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="kb9btau" oct="5" pname="e" />
+                              <note xml:id="l1hgya9d" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="z1jl5f24" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="mr2biwh" n="5">
+                           <note xml:id="njh8p7" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
                         </layer>
                      </staff>
                   </measure>
                   <sb xml:id="sb-2-5" n="3"/>
                   <measure xml:id="measure-18" n="17" facs="#zone-2-5">
-                     <staff xml:id="measure-18-staff-1" n="1">
-                        <layer xml:id="measure-18-layer-1" n="1">
-                           <mRest xml:id="measure-18-mRest-1"/>
+                     <staff xml:id="ses5cj7" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="t170v6o" n="1">
+                           <note xml:id="u17rmf8k" dur.ppq="12" dur="4" oct="5" pname="e">
+                              <verse xml:id="v1a5lz0i" n="1">
+                                 <syl xml:id="wj7mrb6" con="s" wordpos="s">nat</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="zlit33e" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           <note xml:id="bpwt8qx" dur.ppq="12" dur="4" oct="4" pname="a" />
                         </layer>
                      </staff>
+                     <staff xml:id="y1tz0uwg" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="a19bjocm" n="1">
+                           <rest xml:id="bb1hlby" dur.ppq="12" dur="4" />
+                           <chord xml:id="d19hbdsw" dur.ppq="12" dur="4">
+                              <note xml:id="ciztjtk" oct="4" pname="d" />
+                              <note xml:id="e1ca86b8" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="gezhl42" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="izgtr2s" dur.ppq="12" dur="4">
+                              <note xml:id="h1b8ccc1" oct="4" pname="d" />
+                              <note xml:id="js5zhed" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="levrolc" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="zgnihlf" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="m1k7qk6d" n="5">
+                           <note xml:id="ndfj7yo" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <slur xml:id="y1t1udfv" startid="#u17rmf8k" endid="#zlit33e" />
                   </measure>
                   <measure xml:id="measure-19" n="18" facs="#zone-2-6">
-                     <staff xml:id="measure-19-staff-1" n="1">
-                        <layer xml:id="measure-19-layer-1" n="1">
-                           <mRest xml:id="measure-19-mRest-1"/>
+                     <staff xml:id="l1y8mxhv" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="m1tb2t0i" n="1">
+                           <note xml:id="n1bg6kge" dots="1" dur.ppq="18" dur="4" oct="4" pname="a">
+                              <verse xml:id="owpryvm" n="1">
+                                 <syl xml:id="p11u9wi4" con="s" wordpos="s">Mai</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="r1uw3vho" dur.ppq="6" dur="8" oct="4" pname="g" />
+                           <note xml:id="s1iglhqh" dur.ppq="12" dur="4" oct="4" pname="a" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="x1ythgha" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="z73abzu" n="1">
+                           <rest xml:id="a126wzra" dur.ppq="12" dur="4" />
+                           <chord xml:id="dyczu1s" dur.ppq="12" dur="4">
+                              <note xml:id="bikc0sd" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="eo2te3a" oct="5" pname="e" />
+                              <note xml:id="fhxbtoo" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="i1whl40n" dur.ppq="12" dur="4">
+                              <note xml:id="g187oted" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="jn7l938" oct="5" pname="e" />
+                              <note xml:id="k1z0s9o3" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="y1ia41w4" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="l1simff9" n="5">
+                           <note xml:id="m13991rk" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-20" n="19" facs="#zone-2-7">
-                     <staff xml:id="measure-20-staff-1" n="1">
-                        <layer xml:id="measure-20-layer-1" n="1">
-                           <mRest xml:id="measure-20-mRest-1"/>
+                     <staff xml:id="c7lie0a" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="d1g3wzrb" n="1">
+                           <tuplet xml:id="e1m0codr" num="3" numbase="2">
+                              <note xml:id="f9ng3cn" dur.ppq="4" dur="8" oct="4" pname="a">
+                                 <verse xml:id="g2pbjvi" n="1">
+                                    <syl xml:id="h1ocauae" con="s" wordpos="s">als</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="jf85x3p" dur.ppq="4" dur="8" oct="5" pname="e" />
+                              <note xml:id="kf1e8w1" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s" />
+                           </tuplet>
+                           <note xml:id="mz8cwqy" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                           <note xml:id="owi9rd3" dur.ppq="12" dur="4" oct="5" pname="e" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="xc5nfc" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="zgkjjd9" n="1">
+                           <chord xml:id="b1d9bd3d" dur.ppq="12" dur="4">
+                              <note xml:id="arexkcv" oct="4" pname="g" />
+                              <note xml:id="c1irb5a4" oct="4" pname="b" />
+                              <note xml:id="d1yfukup" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="f1i76wiu" dur.ppq="12" dur="4">
+                              <note xml:id="evyel13" oct="4" pname="g" />
+                              <note xml:id="g1nsu1q8" oct="4" pname="b" />
+                              <note xml:id="h1gblxrw" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="jag031q" dur.ppq="12" dur="4">
+                              <note xml:id="ids0k89" oct="4" pname="g" />
+                              <note xml:id="k1xfzm4a" oct="4" pname="b" />
+                              <note xml:id="l5o9rt8" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="y11mi4vt" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="m1jl5bvj" n="5">
+                           <note xml:id="n1ww9z3n" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-21" n="20" facs="#zone-2-8">
-                     <staff xml:id="measure-21-staff-1" n="1">
-                        <layer xml:id="measure-21-layer-1" n="1">
-                           <mRest xml:id="measure-21-mRest-1"/>
+                     <staff xml:id="yq1pjf9" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="bi5w2ir" n="1">
+                           <tuplet xml:id="cbiq5fq" num="3" numbase="2">
+                              <note xml:id="di1xzrv" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s">
+                                 <verse xml:id="ffijyfh" n="1">
+                                    <syl xml:id="g2pfjht" con="s" wordpos="s">al</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="i1xo6a3y" dur.ppq="4" dur="8" oct="5" pname="d" />
+                              <note xml:id="j3q9lp3" dur.ppq="4" dur="8" oct="4" pname="b" />
+                           </tuplet>
+                           <note xml:id="k1wh72x9" dur.ppq="12" dur="4" oct="5" pname="e" />
+                           <note xml:id="l1kufjy4" dur.ppq="12" dur="4" oct="5" pname="d" />
                         </layer>
                      </staff>
+                     <staff xml:id="x1c4382v" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="z1wy0anf" n="1">
+                           <rest xml:id="a1qcyq9s" dur.ppq="12" dur="4" />
+                           <chord xml:id="ct9l78c" dur.ppq="12" dur="4">
+                              <note xml:id="b16rnmka" oct="4" pname="d" />
+                              <note xml:id="d1uf7rhr" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="fycboak" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="h5mht4g" dur.ppq="12" dur="4">
+                              <note xml:id="geru4jc" oct="4" pname="d" />
+                              <note xml:id="iz7q608" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="k1nsbjt0" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="ybszevg" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="l1m6g1k2" n="5">
+                           <note xml:id="m1rz3urc" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
+                        </layer>
+                     </staff>
+                     <dynam xml:id="z17yfm3v" place="below" staff="1" tstamp="1" vgrp="2000">pp</dynam>
                   </measure>
                   <sb xml:id="sb-2-9" n="4"/>
                   <measure xml:id="measure-22" n="21" facs="#zone-2-9">
-                     <staff xml:id="measure-22-staff-1" n="1">
-                        <layer xml:id="measure-22-layer-1" n="1">
-                           <mRest xml:id="measure-22-mRest-1"/>
+                     <staff xml:id="vjhb0mx" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="wedmb94" n="1">
+                           <tuplet xml:id="x1h02nco" num="3" numbase="2">
+                              <note xml:id="y1igmcvx" dur.ppq="4" dur="8" oct="4" pname="b">
+                                 <verse xml:id="z1fyacsp" n="1">
+                                    <syl xml:id="a1t8frqw" con="s" wordpos="s">le</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="c1x8ift6" dur.ppq="4" dur="8" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="e19hugux" dur.ppq="4" dur="8" oct="5" pname="c" accid.ges="s" />
+                           </tuplet>
+                           <note xml:id="geuo8m3" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           <note xml:id="h1ob04s9" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="w1r15ya8" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="y8jtmge" n="1">
+                           <chord xml:id="b166h2rj" dur.ppq="12" dur="4">
+                              <note xml:id="z6xx6dl" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="c1p2dba1" oct="5" pname="e" />
+                              <note xml:id="d84yleo" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="g1keq9qe" dur.ppq="12" dur="4">
+                              <note xml:id="e1vsxxc5" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="hj5pmh5" oct="5" pname="e" />
+                              <note xml:id="istonqn" oct="4" pname="g" />
+                           </chord>
+                           <chord xml:id="l17l27fs" dur.ppq="12" dur="4">
+                              <note xml:id="j1magstl" oct="4" pname="c" accid.ges="s" />
+                              <note xml:id="muskagx" oct="5" pname="e" />
+                              <note xml:id="n14jhez9" oct="4" pname="g" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="x1vzwu8a" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="o1wom990" n="5">
+                           <note xml:id="p1c7u1dt" dots="1" dur.ppq="36" dur="2" oct="3" pname="c" accid.ges="n" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-23" n="22" facs="#zone-2-10">
-                     <staff xml:id="measure-23-staff-1" n="1">
-                        <layer xml:id="measure-23-layer-1" n="1">
-                           <mRest xml:id="measure-23-mRest-1"/>
+                     <staff xml:id="snxtxsk" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="tzffis3" n="1">
+                           <note xml:id="uzn6w39" dur.ppq="24" dur="2" oct="4" pname="b">
+                              <verse xml:id="v1d8c1wi" n="1">
+                                 <syl xml:id="w1acng9j" con="s" wordpos="s">Knos</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="y1terbdh" dur.ppq="12" dur="4" oct="4" pname="f" accid.ges="s" artic="stacc"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="a2fj22m" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="cvw2brj" n="1">
+                           <rest xml:id="dwp9pv7" dur.ppq="12" dur="4" />
+                           <chord xml:id="f1j03nj7" dur.ppq="12" dur="4">
+                              <note xml:id="e1a1cayj" oct="4" pname="d" />
+                              <note xml:id="gy5bpk0" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="i2qalyf" oct="4" pname="a" />
+                           </chord>
+                           <chord xml:id="kcoksyi" dur.ppq="12" dur="4">
+                              <note xml:id="j1b0vzya" oct="4" pname="d" />
+                              <note xml:id="l108kuky" oct="4" pname="f" accid.ges="s" />
+                              <note xml:id="n1j5uwtq" oct="4" pname="a" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="b8v14en" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="oguhsfi" n="5">
+                           <note xml:id="p1hufh18" dots="1" dur.ppq="36" dur="2" oct="3" pname="d" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-24" n="23" facs="#zone-2-11">
-                     <staff xml:id="measure-24-staff-1" n="1">
-                        <layer xml:id="measure-24-layer-1" n="1">
-                           <mRest xml:id="measure-24-mRest-1"/>
+                     <staff xml:id="k16fiya" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="lybrkw8" n="1">
+                           <tuplet xml:id="m17mg9io" num="3" numbase="2">
+                              <note xml:id="nv1z6ox" dur.ppq="4" dur="8" oct="5" pname="e">
+                                 <verse xml:id="o1bri7mn" n="1">
+                                    <syl xml:id="p36ceb4" con="s" wordpos="s">pen</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="rd7l282" dur.ppq="4" dur="8" oct="4" pname="a" />
+                              <note xml:id="s1x2xw8x" dur.ppq="4" dur="8" oct="4" pname="f" accid.ges="s" />
+                           </tuplet>
+                           <note xml:id="u1qgm8du" dur.ppq="12" dur="4" oct="5" pname="d" />
+                           <note xml:id="vvjzzf8" dur.ppq="12" dur="4" oct="5" pname="d" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="zcsalpa" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="bw6k2ca" n="1">
+                           <rest xml:id="civdyci" dur.ppq="12" dur="4" />
+                           <chord xml:id="erfl5gp" dur.ppq="12" dur="4">
+                              <note xml:id="d1hwhebr" oct="4" pname="g" />
+                              <note xml:id="feb0lkp" oct="4" pname="b" />
+                              <note xml:id="gv7eobq" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="i9znppx" dur.ppq="12" dur="4">
+                              <note xml:id="hlezruk" oct="4" pname="g" />
+                              <note xml:id="j4aosu7" oct="4" pname="b" />
+                              <note xml:id="kiu8dqp" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="a1rcj776" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="l158q5g2" n="5">
+                           <note xml:id="mopmrm6" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-25" n="24" facs="#zone-2-12" right="end">
-                     <staff xml:id="measure-25-staff-1" n="1">
-                        <layer xml:id="measure-25-layer-1" n="1">
-                           <mRest xml:id="measure-25-mRest-1"/>
+                     <staff xml:id="fvokg63" n="1" resp="#app-uploaded-encoding">
+                        <layer xml:id="geabzvv" n="1">
+                           <note xml:id="h8nluly" dur.ppq="24" dur="2" oct="4" pname="a">
+                              <verse xml:id="i1ohbmx4" n="1">
+                                 <syl xml:id="j1ne9q3f" con="s" wordpos="s">wun</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="ldztcek" dur.ppq="12" dur="4" oct="5" pname="d" artic="stacc"/>
+                        </layer>
+                     </staff>
+                     <staff xml:id="wnnixkc" n="2" resp="#app-uploaded-encoding">
+                        <layer xml:id="yx4kwl2" n="1">
+                           <rest xml:id="z1dku7b" dur.ppq="12" dur="4" />
+                           <chord xml:id="b9wj2uq" dur.ppq="12" dur="4">
+                              <note xml:id="avkx20" oct="4" pname="g" />
+                              <note xml:id="cboxtqg" oct="4" pname="b" />
+                              <note xml:id="d1y5lpt5" oct="5" pname="d" />
+                           </chord>
+                           <chord xml:id="fb6fn87" dur.ppq="12" dur="4">
+                              <note xml:id="ehm1mi7" oct="4" pname="g" />
+                              <note xml:id="gmao9hm" oct="4" pname="b" />
+                              <note xml:id="hkdq0jy" oct="5" pname="d" />
+                           </chord>
+                        </layer>
+                     </staff>
+                     <staff xml:id="xsdevd0" n="3" resp="#app-uploaded-encoding">
+                        <layer xml:id="i1996wjq" n="5">
+                           <note xml:id="j12dzlbp" dots="1" dur.ppq="36" dur="2" oct="2" pname="g" />
                         </layer>
                      </staff>
                   </measure>
